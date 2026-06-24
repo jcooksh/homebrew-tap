@@ -17,7 +17,7 @@ cask "turbofind" do
   installer script: {
     executable: "/bin/bash",
     args:       ["-c",
-                 "curl -fsSL https://raw.githubusercontent.com/jcooksh/turbofind/main/menubar/brew-install.sh | bash"],
+                 "curl -fsSL https://raw.githubusercontent.com/jcooksh/turbofind/main/install.sh | bash"],
   }
 
   uninstall quit: "com.turbofind.menubar"
