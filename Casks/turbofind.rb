@@ -7,7 +7,7 @@ cask "turbofind" do
   desc "Private, fully-local semantic file search for macOS"
   homepage "https://github.com/jcooksh/turbofind"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   depends_on formula: "python@3.12"
 
   # TurboFind is not a prebuilt, self-contained app: the menu-bar shell drives a
